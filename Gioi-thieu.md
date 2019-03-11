@@ -34,24 +34,24 @@ _Thông tin liên hệ:_
 
 Đồng Hồ Minh Tường
 
-Địa chỉ cửa hàng: 99 & 101 Hàng Bông, Hoàn Kiếm, Hà Nội 100000
-Số điện thoại: 0243 828 8579 - 0904 138 567 - 0932 398 980
-Website: https://donghominhtuong.com.vn/
-Google Folder Minh Tường: http://bit.ly/2N4s97e
-Google Folder Tissot: http://bit.ly/2RYnR21
-Twitter: https://twitter.com/haidangwatches
-Youtube: https://youtu.be/f9wvOHYyPck
-Google Map: https://goo.gl/maps/Ew9WdewW5yG2
+* Địa chỉ cửa hàng: 99 & 101 Hàng Bông, Hoàn Kiếm, Hà Nội 100000
+* Số điện thoại: 0243 828 8579 - 0904 138 567 - 0932 398 980
+* Website: https://donghominhtuong.com.vn/
+* Google Folder Minh Tường: http://bit.ly/2N4s97e
+* Google Folder Tissot: http://bit.ly/2RYnR21
+* Twitter: https://twitter.com/haidangwatches
+* Youtube: https://youtu.be/f9wvOHYyPck
+* Google Map: https://goo.gl/maps/Ew9WdewW5yG2
 
 Theo dõi các Mạng xã hội của Đồng Hồ Minh Tường:
 
-https://www.facebook.com/donghominhtuong.com.vn/
-https://twitter.com/minhtuongwatch
-https://www.scoop.it/u/dong-ho-minh-tuong
-https://www.youtube.com/channel/UCcFi1bW5523nOUzE-gW6GyQ
-https://www.linkedin.com/company/donghominhtuong
-https://myspace.com/donghominhtuong
-https://www.pinterest.com/donghominhtuong/
-https://soundcloud.com/donghominhtuong
-https://donghominhtuong.tumblr.com/
-https://donghominhtuong.blogspot.com/
+* https://www.facebook.com/donghominhtuong.com.vn/
+* https://twitter.com/minhtuongwatch
+* https://www.scoop.it/u/dong-ho-minh-tuong
+* https://www.youtube.com/channel/UCcFi1bW5523nOUzE-gW6GyQ
+* https://www.linkedin.com/company/donghominhtuong
+* https://myspace.com/donghominhtuong
+* https://www.pinterest.com/donghominhtuong/
+* https://soundcloud.com/donghominhtuong
+* https://donghominhtuong.tumblr.com/
+* https://donghominhtuong.blogspot.com/

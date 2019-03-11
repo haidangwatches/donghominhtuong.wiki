@@ -1,6 +1,6 @@
 Cửa hàng Đồng Hồ Minh Tường với thương hiệu trường tồn hàng trăm năm, đây là địa chỉ bán đồng hồ chính hãng uy tín & chất lượng và được rất nhiều người yêu mến và tin tưởng tại Hà Nội. Các sản phẩm của Minh Tường : đồng hồ đeo tay, đồng hồ treo trường, đồng hồ quả lắc, đồng hồ để bàn - báo thức, đồng hồ cây...với những thương hiệu nổi tiếng và cao cấp nhất trên thế giới như: Tissot, Edox, Ogival, Calvin Klein, Citizen, Seiko, Casio, Rhythm... Ngoài thời gian bảo hành của nhà sản xuất, Minh Tường còn cam kết gia tăng thời hạn bảo hành cho khách hàng từ 1-2 năm để đảm bảo khách hàng có được chất lượng dịch vụ tốt nhất.
 
-1. LỊCH SỬ HÌNH THÀNH VÀ PHÁT TRIỂN.
+## 1. LỊCH SỬ HÌNH THÀNH VÀ PHÁT TRIỂN.
 
 Đồng Hồ Minh Tường - thương hiệu trường tồn trăm năm của cụ ông sửa đồng hồ ở cổng chợ Phủ Lý - Hà Nam.
 
@@ -12,7 +12,7 @@ Hai chữ MINH TƯỜNG nghe chừng giản dị nhưng lại mang đầy ý ngh
 
 Cửa hàng đồng hồ Minh Tường phát triển một cách chậm rãi và chắc chắn với phương châm “phát triển đi đôi giữ chất lượng dịch vụ để lại uy tín với khách hàng”. Dựa vào kinh nghiệp của bạn thân đúc kết qua nhiều thế hệ, dựa vào những hiểu biết của chúng tôi qua hàng thế kỷ, Đồng Hồ Minh Tường tự tin giới thiệu tới quý khách hàng những loại đồng tốt nhất trên thị trường cả về kiểu dáng, mẫu mã cũng như chất lượng kỹ thuật.
 
-2. ĐỐI TÁC, TẦM NHÌN, MỤC TIÊU.
+## 2. ĐỐI TÁC, TẦM NHÌN, MỤC TIÊU.
 
 Cửa hàng kinh doanh các loại đồng hồ đeo tay với những thương hiệu đã nổi tiếng và thân quen với người Viêt Nam như Tissot, Calvin Klein, Seiko, Citizen, Casio…và các sản phẩm đồng hồ treo tường, cây đứng để trang trí nhà đến từ hãng Hermle (Đức), Seiko và Rhythm của Nhật Bản.
 
@@ -30,7 +30,7 @@ TẦM NHÌN của Minh Tường là trở thành cửa hàng lâu đời có uy 
 
 Xem thêm: https://donghominhtuong.com.vn/gioi-thieu.html
 
-Thông tin liên hệ:
+_Thông tin liên hệ:_
 
 Đồng Hồ Minh Tường
 

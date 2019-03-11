@@ -2,4 +2,3 @@ Cửa hàng Đồng Hồ Minh Tường với thương hiệu trường tồn hà
 
 ![anh-ngoai-cua-hang-dong-ho-minh-tuong-101-hang-bong](https://donghominhtuong.com.vn/assets/uploads/images/Baiviet/anh-ngoai-cua-hang-dong-ho-minh-tuong-101-hang-bong.jpg)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/f9wvOHYyPck" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
